@@ -1,0 +1,37 @@
+{
+  "name": "vndb-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP-сервер для управления списком визуальных новелл на VNDB.org",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "vndb-mcp": "./server.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --check server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/vndb-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/vndb-mcp/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.0",
+    "zod": "^3.24.2"
+  },
+  "keywords": [
+    "mcp",
+    "vndb",
+    "visual-novel",
+    "visual-novel-database",
+    "mcp-server"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "vndb": {
+      "command": "node",
+      "args": ["${workspaceFolder}/server.js"],
+      "env": {
+        "VNDB_TOKEN": "ваш-токен-здесь"
+      }
+    }
+  }
+}

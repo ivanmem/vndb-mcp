@@ -1,0 +1,15 @@
+# .env с токеном
+.env
+
+# Логи
+*.log
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Node modules
+node_modules/
+
+# Временные файлы
+*.tmp
