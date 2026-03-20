@@ -1,6 +1,6 @@
 # VNDB MCP Server
 
-[![CI](https://github.com/YOUR_USERNAME/vndb-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/vndb-mcp/actions/workflows/ci.yml)
+[![CI](https://github.com/ivanmem/vndb-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/ivanmem/vndb-mcp/actions/workflows/ci.yml)
 [![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](https://opensource.org/licenses/ISC)
 
 MCP-сервер для управления списком визуальных новелл на [VNDB.org](https://vndb.org).

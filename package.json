@@ -13,10 +13,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/vndb-mcp.git"
+    "url": "https://github.com/ivanmem/vndb-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/YOUR_USERNAME/vndb-mcp/issues"
+    "url": "https://github.com/ivanmem/vndb-mcp/issues"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.6.0",
